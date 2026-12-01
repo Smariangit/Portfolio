@@ -12,7 +12,7 @@
 
   /* ── Experience duration ───────────────────────────────── */
   function initExperience() {
-    const start = new Date(2023, 7, 1); // Aug 2023
+    const start = new Date(2024, 1, 1); // Jan 2024
     const now   = new Date();
     let y = now.getFullYear() - start.getFullYear();
     let m = now.getMonth()   - start.getMonth();
